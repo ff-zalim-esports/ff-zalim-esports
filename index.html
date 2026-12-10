@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090909">
+    <meta name="description" content="FF Zalim eSPORTS - Free Fire Tournaments">
+    <title>FF Zalim eSPORTS | Tournament Arena</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top-header">
+    <a href="#home" class="brand" id="brandHome">
+        <span class="brand-mark">FF</span>
+        <span>ZALIM <b>eSPORTS</b></span>
+    </a>
+
+    <button class="header-login" id="loginBtn">LOGIN</button>
+
+    <button id="headerProfileBtn" type="button" hidden aria-label="Open my account">
+        <img id="headerProfileImage" alt="Profile">
+    </button>
+</header>
+
+<!-- HOME PAGE -->
+<div id="homePage">
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="eyebrow">WELCOME TO THE BATTLE ARENA</span>
+                <h1>FF ZALIM<br><span>eSPORTS</span></h1>
+                <p>Choose your match, challenge your opponents and prove your skills.</p>
+                <a href="#matches" class="gold-btn">EXPLORE MATCHES →</a>
+            </div>
+            <div class="hero-symbol">FF</div>
+        </section>
+
+        <section class="section matches-section" id="matches">
+            <div class="section-heading">
+                <span class="eyebrow">CHOOSE YOUR BATTLE</span>
+                <h2>TOURNAMENT <span>ARENA</span></h2>
+                <p>Select your preferred tournament.</p>
+            </div>
+
+            <div class="category-heading">
+                <div>
+                    <h3>CLASSIC SQUAD / CUSTOM ROOM</h3>
+                    <p>Choose your weapon and team size.</p>
+                </div>
+                <span class="category-number">06 MATCHES</span>
+            </div>
+            <div class="tournament-grid" id="classicGrid"></div>
+
+            <div class="category-heading br-heading">
+                <div>
+                    <h3>BR RANK</h3>
+                    <p>Solo · Duo · Squad</p>
+                </div>
+                <span class="category-number">03 MATCHES</span>
+            </div>
+            <div class="tournament-grid" id="brGrid"></div>
+        </section>
+
+        <section class="section how-section" id="how">
+            <div class="section-heading">
+                <span class="eyebrow">GET STARTED</span>
+                <h2>HOW TO <span>PLAY</span></h2>
+            </div>
+            <div class="steps-grid">
+                <article class="step-card">
+                    <span>01</span><h3>Login</h3>
+                    <p>Login using your mobile number.</p>
+                </article>
+                <article class="step-card">
+                    <span>02</span><h3>Choose Match</h3>
+                    <p>Select your preferred tournament.</p>
+                </article>
+                <article class="step-card">
+                    <span>03</span><h3>Book Slot</h3>
+                    <p>Check tournament details and availability.</p>
+                </article>
+                <article class="step-card">
+                    <span>04</span><h3>Join Match</h3>
+                    <p>Check your Room ID, Password and timing when published.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section contact-section" id="contact">
+            <div class="contact-panel">
+                <div class="contact-icon">✆</div>
+                <div class="contact-copy">
+                    <span class="eyebrow">WE ARE HERE TO HELP</span>
+                    <h2>NEED <span>SUPPORT?</span></h2>
+                    <p>Registration, tournament ya kisi bhi issue ke liye WhatsApp par contact karein.</p>
+                </div>
+                <a href="https://wa.me/919033671549" class="contact-whatsapp"
+                   id="contactSectionBtn" target="_blank" rel="noopener">
+                    <span class="contact-whatsapp-icon">◉</span>
+                    CHAT ON WHATSAPP
+                </a>
+            </div>
+        </section>
+
+        <section class="section account-section" id="account">
+            <div class="section-heading">
+                <span class="eyebrow">PLAYER ACCOUNT</span>
+                <h2>MY <span>ACCOUNT</span></h2>
+                <p>Login to view your profile and tournament information.</p>
+                <button class="gold-btn" id="myTournamentsBtn">MY ACCOUNT</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="brand footer-brand">
+            <span class="brand-mark">FF</span>
+            <span>ZALIM <b>eSPORTS</b></span>
+        </div>
+        <p>Compete with skill. Play with fairness.</p>
+        <p class="copyright">© 2026 FF Zalim eSPORTS. All rights reserved.</p>
+    </footer>
+
+    <a href="https://wa.me/919033671549" class="whatsapp-btn"
+       id="whatsappBtn" target="_blank" rel="noopener">
+        <span class="wa-symbol">◉</span><span class="wa-label">Chat</span>
+    </a>
+
+    <nav class="bottom-nav">
+        <a href="#home" class="nav-item active" data-nav="home">
+            <span>⌂</span><small>Home</small>
+        </a>
+        <a href="#matches" class="nav-item" data-nav="matches">
+            <span>⚔</span><small>Matches</small>
+        </a>
+        <a href="https://wa.me/919033671549" class="nav-item"
+           id="contactNav" target="_blank" rel="noopener">
+            <span>✆</span><small>Contact Us</small>
+        </a>
+        <button class="nav-item" id="meNav">
+            <span>♙</span><small>Me</small>
+        </button>
+    </nav>
+</div>
+
+<!-- SEPARATE DASHBOARD PAGE -->
+<section id="dashboardPage" hidden>
+    <div class="dashboard-top">
+        <button type="button" id="backHomeBtn" class="back-home-btn">← Back to Home</button>
+        <span class="eyebrow">PLAYER CONTROL CENTER</span>
+        <h1>MY <span>DASHBOARD</span></h1>
+    </div>
+
+    <div class="dashboard-container">
+        <div class="dashboard-profile-card">
+            <div class="dashboard-profile-info">
+                <img id="dashboardPhoto" alt="Player Profile" hidden>
+                <div class="dashboard-avatar" id="dashboardAvatar">P</div>
+                <div class="dashboard-player-details">
+                    <h2 id="dashboardName">Player</h2>
+                    <p id="dashboardMobile">Mobile: -</p>
+                    <small id="dashboardDob"></small>
+                </div>
+            </div>
+
+            <button type="button" id="editProfileBtn" class="edit-profile-icon"
+                    aria-label="Edit profile" title="Edit Profile">✎</button>
+        </div>
+
+        <div class="dashboard-stats" id="dashboardStats">
+            <div class="dashboard-stat-card">
+                <span>MATCHES BOOKED</span>
+                <strong id="matchesBooked">0</strong>
+            </div>
+            <div class="dashboard-stat-card">
+                <span>POINTS</span>
+                <strong id="playerPoints">0</strong>
+            </div>
+        </div>
+
+        <section class="wallet-card">
+            <span class="eyebrow">PLAYER WALLET</span>
+            <h2>Wallet Overview</h2>
+
+            <div class="wallet-balance">
+                <span>AVAILABLE BALANCE</span>
+                <strong>₹0</strong>
+            </div>
+
+            <button type="button" class="gold-btn deposit-btn" id="depositInfoBtn">
+                + DEPOSIT
+            </button>
+
+            <p class="wallet-note">Wallet facility is currently not active.</p>
+        </section>
+
+        <div class="dashboard-bottom">
+            <button type="button" id="logoutBtn" class="logout-btn">LOGOUT</button>
+        </div>
+    </div>
+</section>
+
+<!-- LOGIN / REGISTER -->
+<div class="modal" id="loginModal">
+    <div class="modal-box">
+        <button class="close-modal" data-close="loginModal">×</button>
+        <span class="eyebrow">PLAYER ACCOUNT</span>
+        <h2>WELCOME <span>PLAYER</span></h2>
+        <p>Login or create your FF Zalim eSPORTS account.</p>
+
+        <div class="auth-tabs">
+            <button class="gold-btn" id="showLoginBtn" type="button">LOGIN</button>
+            <button class="gold-btn" id="showRegisterBtn" type="button">REGISTER</button>
+        </div>
+
+        <form id="loginForm">
+            <label for="loginMobile">Mobile Number</label>
+            <input id="loginMobile" type="tel" maxlength="10"
+                   inputmode="numeric" placeholder="10-digit mobile number" required>
+            <label for="loginPassword">Password</label>
+            <input id="loginPassword" type="password" placeholder="Enter password" required>
+            <label id="loginCaptchaQuestion" for="loginCaptchaAnswer">CAPTCHA loading...</label>
+            <div class="captcha-row">
+                <input id="loginCaptchaAnswer" type="number" placeholder="Answer" required>
+                <button class="gold-btn" id="refreshLoginCaptcha" type="button">↻</button>
+            </div>
+            <button class="gold-btn full-btn" type="submit">LOGIN</button>
+        </form>
+
+        <form id="registerForm" hidden>
+            <label for="registerMobile">Mobile Number</label>
+            <input id="registerMobile" type="tel" maxlength="10"
+                   inputmode="numeric" placeholder="10-digit mobile number" required>
+            <label for="registerPassword">New Password</label>
+            <input id="registerPassword" type="password"
+                   placeholder="At least 6 characters" minlength="6" required>
+            <label for="confirmPassword">Confirm Password</label>
+            <input id="confirmPassword" type="password"
+                   placeholder="Re-enter password" minlength="6" required>
+            <label id="registerCaptchaQuestion" for="registerCaptchaAnswer">CAPTCHA loading...</label>
+            <div class="captcha-row">
+                <input id="registerCaptchaAnswer" type="number" placeholder="Answer" required>
+                <button class="gold-btn" id="refreshRegisterCaptcha" type="button">↻</button>
+            </div>
+            <button class="gold-btn full-btn" type="submit">CREATE ACCOUNT</button>
+        </form>
+        <p class="small-note" id="authMessage" aria-live="polite">
+            Your mobile number is used as your account login ID.
+        </p>
+    </div>
+</div>
+
+<!-- PROFILE EDIT / SETUP -->
+<div class="modal" id="profileModal">
+    <div class="modal-box">
+        <button class="close-modal" data-close="profileModal">×</button>
+        <span class="eyebrow">PLAYER PROFILE</span>
+        <h2>EDIT <span>PROFILE</span></h2>
+        <p>Update your player details.</p>
+
+        <form id="profileForm" enctype="multipart/form-data">
+            <label for="playerName">Player Name</label>
+            <input id="playerName" name="player_name" type="text"
+                   maxlength="30" placeholder="Enter Player Name" required>
+            <label for="dateOfBirth">Date of Birth (Optional)</label>
+            <input id="dateOfBirth" name="date_of_birth" type="date">
+            <label for="profilePhoto">Profile Photo (Optional)</label>
+            <input id="profilePhoto" name="profile_photo"
+                   type="file" accept=".jpg,.jpeg,.png,.webp">
+            <button class="gold-btn full-btn" type="submit">SAVE PROFILE</button>
+            <button class="gold-btn full-btn" id="skipDobBtn" type="button">
+                SKIP DATE OF BIRTH
+            </button>
+        </form>
+        <p class="small-note" id="profileMessage" aria-live="polite"></p>
+    </div>
+</div>
+
+<!-- BOOKING DETAILS -->
+<div class="modal" id="bookingModal">
+    <div class="modal-box booking-box">
+        <button class="close-modal" data-close="bookingModal">×</button>
+        <span class="eyebrow">TOURNAMENT INFORMATION</span>
+        <h2 id="bookingTitle">MATCH DETAILS</h2>
+        <div id="bookingDetails"></div>
+        <div id="bookingWarning"></div>
+        <div class="booking-accept" id="bookingAccept"></div>
+        <button class="gold-btn full-btn" id="continueBookingBtn">CONTINUE</button>
+        <p class="small-note">Tournament booking is not available through this demo account page.</p>
+    </div>
+</div>
+
+<!-- INFORMATION -->
+<div class="modal" id="infoModal">
+    <div class="modal-box">
+        <button class="close-modal" data-close="infoModal">×</button>
+        <span class="eyebrow">FF ZALIM eSPORTS</span>
+        <h2 id="infoTitle">INFORMATION</h2>
+        <p id="infoMessage"></p>
+        <button class="gold-btn full-btn" data-close="infoModal">OK</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
